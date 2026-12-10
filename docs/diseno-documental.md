@@ -13,7 +13,7 @@ traces: [REQ-HIS-Documentacion-De-Uso, ADR-0007]
 ---
 # Ficha de diseño documental
 
-Aplicación del conocimiento `DocsAsCode-Designing-Specification` 1.5 (`fe51898`, declarado en `consulta:` de `cdd/cdd.lock.md`; ADR-0007) con su mapa de carga «diseñar desde cero» (§2, §3 y §5.1; §6 para verificar). El conocimiento se rotula «borrador ensayado, no probado» y pide usarlo como guía con criterio: esta ficha sigue su numeración, en forma condensada, y anota lo que no se aplicó. Donde choca con la norma CDD, manda la norma.
+Aplicación del conocimiento `DocsAsCode-Designing-Specification` 1.5 (`fe51898`, declarado en `consulta:` de `CDD/CDD.lock.md`; ADR-0007) con su mapa de carga «diseñar desde cero» (§2, §3 y §5.1; §6 para verificar). El conocimiento se rotula «borrador ensayado, no probado» y pide usarlo como guía con criterio: esta ficha sigue su numeración, en forma condensada, y anota lo que no se aplicó. Donde choca con la norma CDD, manda la norma.
 
 | Campo | Valor |
 |---|---|
@@ -44,7 +44,7 @@ Comandos del bloque de §3.1 del conocimiento, corridos en el árbol de la rama 
 | Versión declarada dos veces | 2 | 0 | — |
 | Estado «planificado» en la documentación técnica | 3 sobre `docs/` | 0 | Las coincidencias son «previsto» y «todos» en prosa |
 | Traza de la interfaz a una unidad ajena | 4 | — | No hay ayuda al usuario final (CL-06 inactiva) |
-| Puntero a un documento obsoleto | 5 | 0 | Sin CHANGELOG en la raíz; el del corpus vive en `cdd/corpus/` |
+| Puntero a un documento obsoleto | 5 | 0 | Sin CHANGELOG en la raíz; el del corpus vive en `CDD/Corpus/` |
 | Espacios de IDs en uso | 7 | REQ, PAR, LAZ, ADR, CE, TS, SPR, DEC… | Los de la norma CDD; ninguno choca con `USO` ni `FIC` |
 | Plataformas | 8 | `net10.0` | Un solo destino; la CI corre en `ubuntu-latest` |
 | Prefijos nuevos libres | 9 | `USO` 0, `FIC` 0 | Libres fuera de `docs/` |
@@ -54,9 +54,9 @@ Comandos del bloque de §3.1 del conocimiento, corridos en el árbol de la rama 
 
 | Id | Pregunta | Valor | Evidencia | Clase |
 |---|---|---|---|---|
-| D-01 | Escenario | Servicio con paquetes (imagen de contenedor y cliente .NET); sin sitio publicado; marco de especificación: CDD; topología: mismo repositorio | `README.md`, `cdd/cdd.lock.md` | P |
+| D-01 | Escenario | Servicio con paquetes (imagen de contenedor y cliente .NET); sin sitio publicado; marco de especificación: CDD; topología: mismo repositorio | `README.md`, `CDD/CDD.lock.md` | P |
 | D-02 | Clases activas | CL-01, CL-03, CL-05, CL-07, CL-13 (§3) | §3 | P |
-| D-04 | Registro de IDs | El de la norma CDD para el corpus; `USO-nn` y `FIC-nn` para `docs/` | `cdd/corpus/` | P |
+| D-04 | Registro de IDs | El de la norma CDD para el corpus; `USO-nn` y `FIC-nn` para `docs/` | `CDD/Corpus/` | P |
 | D-05 | Dónde vive cada pieza | `docs/` del repositorio principal, versionada con el código | ADR-0007 | P |
 | D-06 | Ancla | El commit; la página dice la versión de la imagen que documenta (`1.0.0`) | `docs/README.md` | P |
 | D-08 | Frontmatter | El mínimo de §5.2 del conocimiento | cada página | P |
@@ -71,7 +71,7 @@ Comandos del bloque de §3.1 del conocimiento, corridos en el árbol de la rama 
 
 | Clase | Activa | Motivo | Dónde vive |
 |---|---|---|---|
-| CL-01 | sí | Esta ficha (A-01) y el corpus CDD | `docs/diseno-documental.md`, `cdd/corpus/` |
+| CL-01 | sí | Esta ficha (A-01) y el corpus CDD | `docs/diseno-documental.md`, `CDD/Corpus/` |
 | CL-03 | sí | Ya existía | `AGENTS.md` |
 | CL-05 | sí | Contrato OpenAPI emitido en ejecución por el host | `/openapi/v1.json`; la prueba lo levanta y lo contrasta con `docs/` |
 | CL-07 | sí | Documentación técnica escrita del producto | `docs/` (no `docs/tecnica/`: es la única carpeta de documentación de uso) |
@@ -106,6 +106,6 @@ No se producen: dependen de adoptar la compuerta de origen y su registro, que D-
 
 | Comprobación | Resultado |
 |---|---|
-| Prueba de la documentación (rojo, verde y mutantes de `docs/`) | Evidencia de PAR-PTE-06 en `cdd/parcelas/PAR-PTE-06-Documentacion/evidencia/` |
+| Prueba de la documentación (rojo, verde y mutantes de `docs/`) | Evidencia de PAR-PTE-06 en `CDD/Parcelas/PAR-PTE-06-Documentacion/Evidencia/` |
 | Barrido de lo privado | §1, comando 12b |
 | Par rojo/verde de la compuerta de origen | No aplica: no se adoptó (D-09) |
