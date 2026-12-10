@@ -16,7 +16,7 @@ rutas: []
 
 ## 1. Contexto
 
-LAZ-0011: vincular «58HB6» desde Ajustes de Android (vínculo dedicado, `createBond`) y conectar después dejaba la conexión sin cifrar. El diagnóstico de PAR-PTE-07 (`cdd/parcelas/PAR-PTE-07-Vinculo-Desde-Ajustes/evidencia/2026-11-27-diagnostico.md`) muestra que la pila propia hace su parte: responde el pedido de capacidades, confirma, recibe la clave (Link Key Notification) y, en la conexión siguiente, nunca recibe el pedido de clave porque Android no lo hace. Del lado de Android:
+LAZ-0011: vincular «58HB6» desde Ajustes de Android (vínculo dedicado, `createBond`) y conectar después dejaba la conexión sin cifrar. El diagnóstico de PAR-PTE-07 (`CDD/Parcelas/PAR-PTE-07-Vinculo-Desde-Ajustes/Evidencia/2026-11-27-diagnostico.md`) muestra que la pila propia hace su parte: responde el pedido de capacidades, confirma, recibe la clave (Link Key Notification) y, en la conexión siguiente, nunca recibe el pedido de clave porque Android no lo hace. Del lado de Android:
 
 - netsim da el manejador 0 a la primera conexión después de encender el Bluetooth de Android;
 - la pila de Android busca el equipo de cada evento por manejador, y los equipos que carga de su configuración nacen con el manejador de LE en 0 (`BTM_SecAddDevice` reserva el registro con `osi_calloc` y sólo fija el de BR/EDR; `btm_find_dev_by_handle` compara los dos);

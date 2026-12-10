@@ -2,7 +2,7 @@
 
 Emulador de una impresora térmica Bluetooth ESC/POS de 58 mm (58HB6) para pruebas locales, en contenedor y de extremo a extremo con el emulador de Android. Su meta es entregar cada ticket como imagen PNG por una API HTTP (OpenAPI y Scalar) y un visor web. Tecnología: .NET 10; solución `PrintThermal.Emulator`.
 
-**Estado:** versión 1.0 (sprint 1, `cdd/sprints/SPR-01.md`). La impresora emulada se anuncia por Bluetooth Classic como «58HB6» en el emulador de Android, recibe por RFCOMM, interpreta ESC/POS a PNG y entrega cada ticket por la API y el visor. La fidelidad contra la 58HB6 física no está medida.
+**Estado:** versión 1.0 (sprint 1, `CDD/Sprints/SPR-01.md`). La impresora emulada se anuncia por Bluetooth Classic como «58HB6» en el emulador de Android, recibe por RFCOMM, interpreta ESC/POS a PNG y entrega cada ticket por la API y el visor. La fidelidad contra la 58HB6 física no está medida.
 
 ## Documentación de uso
 

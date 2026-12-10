@@ -21,7 +21,7 @@ parcela:
 
 ## 1. Duda o hallazgo
 
-PAR-PTE-05, 2026-11-27 (`cdd/parcelas/PAR-PTE-05-Distribucion/evidencia/capturas/visor-ticket.png`): en el Chrome del
+PAR-PTE-05, 2026-11-27 (`CDD/Parcelas/PAR-PTE-05-Distribucion/Evidencia/capturas/visor-ticket.png`): en el Chrome del
 emulador de Android, con pantalla de 540 px, el ticket desborda a la derecha de su tarjeta y el texto de la tarjeta se
 corta. Quedó como hallazgo fuera de alcance de esa parcela.
 

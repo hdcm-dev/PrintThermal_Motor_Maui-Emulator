@@ -23,7 +23,7 @@ rutas:
 
 Un host ASP.NET Core expone `/api/...`: estado, lista de tickets, último, un ticket por id en `.png` y `.bin`, esperar un ticket con tiempo máximo y borrar; publica OpenAPI en `/openapi/v1.json` y la página Scalar en `/scalar`; escucha sólo en local salvo configuración (ADR-0001).
 
-El contrato (PAR-PTE-04, D3 con los cambios de la mesa ciega; detalle en `cdd/parcelas/PAR-PTE-04-Acceso/plan.md` §1):
+El contrato (PAR-PTE-04, D3 con los cambios de la mesa ciega; detalle en `CDD/Parcelas/PAR-PTE-04-Acceso/Plan.md` §1):
 
 | Ruta | Qué devuelve |
 |---|---|

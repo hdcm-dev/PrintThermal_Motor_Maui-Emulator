@@ -81,7 +81,7 @@ Ver `tasks.md`.
 ## Cierre
 
 - Versiones subidas: REQ-HIS-Imagen-Publicada v1 → v2 (historia y `modifica`; `rutas:` suma `tests/…/Distribucion/**`) y REQ-HIS-Api-De-Tickets v2 → v3 (`modifica`; `rutas:` suma `src/PrintThermal.Emulator.Api/Integracion/**`).
-- Changelog: «PAR-PTE-05 · Imagen del emulador…» en `cdd/corpus/CHANGELOG.md`.
+- Changelog: «PAR-PTE-05 · Imagen del emulador…» en `CDD/Corpus/CHANGELOG.md`.
 - Evidencia (corridas con SDK 10.0.403 en contenedor con turno en el equipo de cómputo):
   - `evidencia/2026-11-27-rojo.txt`: 9 de 123 en rojo sobre el esqueleto (las nuevas, por la causa esperada). Las cinco pruebas que sumó la auditoría se escribieron con el código ya hecho: no tienen rojo propio y su poder lo mide la mutación.
   - `evidencia/2026-11-27-pruebas.txt` y `.trx`: 131 de 131 en verde.

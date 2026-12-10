@@ -75,11 +75,11 @@ Después de PAR-PTE-05: documenta la imagen publicada (`v1.0.0`). Re-planificada
 
 - Re-planificación previa en su propio PR (#6, merge `dd71ee5`): base en `main` `7192bce`, `lee` vigentes, REQ-02 y D1-D2.
 - Versiones subidas: REQ-HIS-Documentacion-De-Uso v1 → v2 (historia y `modifica`; criterio de deriva; `rutas:` suma `tests/PrintThermal.Emulator.Tests/Documentacion/**`).
-- Changelog: «PAR-PTE-06 · Documentación de uso como código…» en `cdd/corpus/CHANGELOG.md`. Sprint: fila cerrada en `SPR-01.md`.
+- Changelog: «PAR-PTE-06 · Documentación de uso como código…» en `CDD/Corpus/CHANGELOG.md`. Sprint: fila cerrada en `SPR-01.md`.
 - Entregado: `docs/` con nueve páginas (índice, qué es y límites, montaje, emparejar e imprimir, API, visor y Scalar, diagnóstico, recetas y la ficha de diseño documental del conocimiento declarado en `consulta:`), frontmatter mínimo del conocimiento (`USO-nn`, `FIC-01`) y enlace desde `README.md`. El contrato de la API no se repite: remite a `/openapi/v1.json` y `/scalar`.
 - Evidencia (SDK 10.0.403 en contenedor, con turno en el equipo de cómputo, perfil liviano):
   - `evidencia/2026-11-27-rojo.txt`: las 2 pruebas nuevas en rojo sobre `e37a483` (sin `docs/`), por la causa esperada; 131 de 131 las demás.
-  - `evidencia/2026-11-27-pruebas.txt` y `.trx`: 133 de 133 sobre `fde0679`; después sólo cambió texto de `docs/` fuera de los bloques de código y registros de `cdd/` (la CI del PR corre sobre la cabeza).
+  - `evidencia/2026-11-27-pruebas.txt` y `.trx`: 133 de 133 sobre `fde0679`; después sólo cambió texto de `docs/` fuera de los bloques de código y registros de `CDD/` (la CI del PR corre sobre la cabeza).
   - `evidencia/2026-11-27-mutacion.txt`: mutantes de `docs/` (ruta, variable, ejemplo del cliente, mensaje de registro, ejemplo ejecutable, parámetro, versión de la imagen, enlace, ancla, rango, campo JSON, página) y del código con `docs/` sin cambiar (clave de configuración, ruta, región del ejemplo, valor por omisión, plazo por omisión): 17 de 17 en rojo sobre `fde0679`.
 - Decisiones: D1 a D4 son K1. La ficha deja D-09/D-10 decididas por el responsable de las decisiones técnicas del producto, por delegación de la persona.
 - Divergencia corpus/código: ninguna. ADR-0007 pide `docs/` sin IA Layer: no se integró.

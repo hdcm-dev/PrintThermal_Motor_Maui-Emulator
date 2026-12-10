@@ -42,7 +42,7 @@ La página se actualiza sola con la espera larga de `/api/tickets/esperar`. Se r
 ## 3. Trazas
 
 - Sube de: REQ-EPI-Acceso
-- Implementado en: `src/PrintThermal.Emulator.Api/Visor/` (`App`, `Routes`, `Inicio`) y `src/PrintThermal.Emulator.Api/wwwroot/` (`visor.css`, `favicon.svg`); prueba en `tests/PrintThermal.Emulator.Tests/Visor/`; recorrido en navegador real en `cdd/parcelas/PAR-PTE-04-Acceso/recorrido/`.
+- Implementado en: `src/PrintThermal.Emulator.Api/Visor/` (`App`, `Routes`, `Inicio`) y `src/PrintThermal.Emulator.Api/wwwroot/` (`visor.css`, `favicon.svg`); prueba en `tests/PrintThermal.Emulator.Tests/Visor/`; recorrido en navegador real en `CDD/Parcelas/PAR-PTE-04-Acceso/Recorrido/`.
 
 ## 4. Historial
 
@@ -51,4 +51,4 @@ La página se actualiza sola con la espera larga de `/api/tickets/esperar`. Se r
 | v1 | siembra | Alta |
 | v2 | PAR-PTE-04 | Visor de una página con lista, ticket a escala, descargas, limpiar, estado y actualización por espera; rutas de pruebas |
 | v3 | LAZ-0015 | Criterio de pantalla angosta: el ticket no desborda su tarjeta |
-| v4 | PAR-PTE-07 | La tarjeta del ticket se ajusta al ancho disponible (LAZ-0015); recorrido en `cdd/parcelas/PAR-PTE-07-Vinculo-Desde-Ajustes/recorrido/` |
+| v4 | PAR-PTE-07 | La tarjeta del ticket se ajusta al ancho disponible (LAZ-0015); recorrido en `CDD/Parcelas/PAR-PTE-07-Vinculo-Desde-Ajustes/Recorrido/` |

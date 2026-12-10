@@ -210,7 +210,7 @@ Mismo auditor, contexto nuevo, sobre la cabeza `b9ec3f5` (árbol limpio). Texto 
 > ## Menores
 >
 > **3. Pendiente escondido en la prosa: la licencia OFL en la imagen** (`parcela.md:104`, «Para PAR-PTE-05…»).
-> - `cdd/parcelas/PAR-PTE-05-Distribucion` no menciona OFL ni Terminus, y no hay LAZ.
+> - `CDD/Parcelas/PAR-PTE-05-Distribucion` no menciona OFL ni Terminus, y no hay LAZ.
 > - La segunda ronda #2 pidió registrarlo. La respuesta sólo agregó la prueba sobre la salida de la compilación. Es una obligación de licencia (OFL §2) que hoy no verifica nadie.
 >
 > **4. Una excepción de un suscriptor deja el comando trabado** (`Interprete.cs:91-94`).

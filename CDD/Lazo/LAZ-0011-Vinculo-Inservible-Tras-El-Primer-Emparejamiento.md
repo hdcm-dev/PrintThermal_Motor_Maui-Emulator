@@ -21,7 +21,7 @@ parcela:
 
 ## 1. Duda o hallazgo
 
-PAR-PTE-03, 2026-11-27, prueba real (`cdd/parcelas/PAR-PTE-03-Medio-Emulado/evidencia/2026-11-27-prueba-real.txt` §3).
+PAR-PTE-03, 2026-11-27, prueba real (`CDD/Parcelas/PAR-PTE-03-Medio-Emulado/Evidencia/2026-11-27-prueba-real.txt` §3).
 El toque en «Pair» llegó 31 s después del pedido de confirmación. Android dejó el vínculo (state=12), pero su seguridad
 quedó en «AUTHENTICATING» y en la conexión siguiente no pidió la clave de enlace: el RFCOMM venció por tiempo. Se
 repitió con otra dirección y el toque a tiempo, y funcionó. La causa no está separada: el reintento cambió a la vez la

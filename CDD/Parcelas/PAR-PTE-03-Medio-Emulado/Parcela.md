@@ -82,7 +82,7 @@ Sin persona en esta corrida; no hubo huecos que reabrieran la parcela. Lo que el
 ## Cierre
 
 - Versiones subidas: REQ-HIS-Descubrimiento-Y-Emparejamiento v1 → v2 y REQ-HIS-Recepcion-Integra v1 → v2 (`rutas:` con sus pruebas, trazas al código; D5). ADR-0004 no se tocó (gobierno humano).
-- Changelog: «PAR-PTE-03 · Transporte Bluetooth Classic propio en C# …» en `cdd/corpus/CHANGELOG.md`. Sprint: fila de PAR-PTE-03 en `cdd/sprints/SPR-01.md`.
+- Changelog: «PAR-PTE-03 · Transporte Bluetooth Classic propio en C# …» en `CDD/Corpus/CHANGELOG.md`. Sprint: fila de PAR-PTE-03 en `CDD/Sprints/SPR-01.md`.
 - Evidencia:
   - `evidencia/2026-11-27-rojo.txt`: las 13 pruebas escritas primero, en rojo; las 4 del esqueleto, en verde.
   - `evidencia/2026-11-27-pruebas.txt` y `.trx`: 22 de 22 en verde, 18 nuevas y 4 del esqueleto. Las 5 nuevas que no estuvieron en el rojo se escribieron después: transporte gRPC (2), sin pings, desconexión a mitad de ticket y opción L2CAP desconocida.

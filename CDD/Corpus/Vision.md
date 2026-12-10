@@ -3,7 +3,7 @@ id: VIS
 version: 1
 gobierno: humano
 tipo: explicacion
-aprobado: "Fernando 2026-11-27 versión: 1 sha256: f5f7f411ec88647d4fcfcb33ddbfdacd3a84b11a1f064331855b000f4acfab1c testimonio: cdd/testimonios/Vision/OUTPUTs/01-respuestas.md"
+aprobado: "Fernando 2026-11-27 versión: 1 sha256: f5f7f411ec88647d4fcfcb33ddbfdacd3a84b11a1f064331855b000f4acfab1c testimonio: CDD/Testimonios/Vision/OUTPUTs/01-respuestas.md migrada: 0.16.1"
 procedencia: humano
 rutas: []
 ---
@@ -59,4 +59,4 @@ Raíz: repositorio `PrintThermal_Motor_Maui-Emulator.Documentacion`.
 
 - `PROMPTs/intake.md`, versión 1.2, firmado el 2026-11-27 (sha256 `86b40e98947511c1d7c4c260f7b944b104e3f85748ddcd46e52ef2e0ca80e442`).
 - `PROMPTs/SDD/01-Analisis-Idea-Inicial/Idea-Inicial.md` §7 (pedido 7) y §8 (pedido 8), 2026-11-27.
-- Decisiones: `cdd/corpus/decisiones/` de este repositorio.
+- Decisiones: `CDD/Corpus/Decisiones/` de este repositorio.

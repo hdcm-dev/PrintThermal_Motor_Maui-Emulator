@@ -21,7 +21,7 @@ parcela:
 
 ## 1. Duda o hallazgo
 
-PAR-PTE-07, 2026-11-27 (`cdd/parcelas/PAR-PTE-07-Vinculo-Desde-Ajustes/evidencia/`): Android con netsim atribuye los
+PAR-PTE-07, 2026-11-27 (`CDD/Parcelas/PAR-PTE-07-Vinculo-Desde-Ajustes/Evidencia/`): Android con netsim atribuye los
 eventos del manejador 0 al primer equipo que cargó de su configuración. Medido en esa parcela: vincular conectando como
 primera conexión con otros equipos vinculados vence en el primer intento y, tras la reconexión breve (ADR-0009), el
 segundo cifra (1 de 1). Sin medir:

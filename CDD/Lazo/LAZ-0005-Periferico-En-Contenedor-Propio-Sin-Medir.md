@@ -24,7 +24,7 @@ parcela: PAR-PTE-05
 PAR-PTE-03, 2026-11-27. El intake (§8) pide un «contenedor aparte unido a la red del contenedor del emulador». La prueba
 real de PAR-PTE-03 corrió el periférico dentro del contenedor del emulador (`docker exec`), igual que la prueba corta,
 porque netsim publica su gRPC sólo en loopback dentro de ese contenedor y no se llega desde otro equipo
-(`cdd/parcelas/PAR-PTE-03-Medio-Emulado/evidencia/2026-11-27-prueba-real.txt` §1). Un contenedor propio con
+(`CDD/Parcelas/PAR-PTE-03-Medio-Emulado/Evidencia/2026-11-27-prueba-real.txt` §1). Un contenedor propio con
 `--network container:<emulador>` comparte ese loopback, pero no se midió: falta un turno aparte en el equipo del
 emulador. Supuesto que cambia la imagen y el montaje (PAR-PTE-05, PAR-PTE-06) si es falso.
 

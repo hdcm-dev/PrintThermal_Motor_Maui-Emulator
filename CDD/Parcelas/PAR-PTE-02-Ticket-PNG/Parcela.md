@@ -94,7 +94,7 @@ Plan y tareas en `plan.md` y `tasks.md` (velocidad completa).
 
 - Versiones subidas: REQ-HIS-Ticket-A-Png v1 → v2 y REQ-HIS-Almacen-De-Tickets v1 → v2 (enunciado, criterios, trazas y `rutas:` con sus pruebas, D7). `lee` pasó a REQ-HIS-Compilacion-Verificada@v2 y `base_commit` a `9dec7ce` por re-planificación en `main` (`af03a45`), por el «I-3 anticipado» de `ready --contra main`.
 - PAR-PTE-04 lee REQ-HIS-Almacen-De-Tickets@v1: al empezar, su `ready --contra main` pedirá subir la huella a v2 (I-3).
-- Changelog: «PAR-PTE-02 · …» en `cdd/corpus/CHANGELOG.md`.
+- Changelog: «PAR-PTE-02 · …» en `CDD/Corpus/CHANGELOG.md`.
 - Evidencia: `evidencia/2026-11-27-rojo.txt` (30 de 30 pruebas nuevas en rojo contra el API sin implementar; las 4 del esqueleto en verde), `evidencia/2026-11-27-pruebas.txt` y `.trx` (61 de 61 en verde tras las tres rondas de auditoría, SDK 10.0.403 en contenedor con turno 266), `evidencia/2026-11-27-mutacion.txt` (29 mutantes, los 29 en rojo: uno o más por cada REQ y por cada guarda agregada en las auditorías). Las pruebas agregadas después de la corrida roja no tienen su propio rojo previo: su rojo es el de su mutante. Sin mutante propio quedan los oráculos de los dorados de texto (revisión a ojo) y la limpieza de archivos ante un error de disco.
 - Decisiones: D1 a D7, todas K1, sin K3 pendiente.
 - Auditor: `evidencia/2026-11-27-auditoria.md`, tres rondas («refutado» en las tres; lo atendido o registrado, en sus §2, §4 y §6). No se corrió una cuarta.

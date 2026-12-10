@@ -28,11 +28,11 @@ El conocimiento existente es `DocsAsCode-Designing-Specification` 1.5 (base de c
 
 ## 3. Decisión
 
-A. La persona dejó la elección al agente («Si querés…», 2026-11-27); el arranque la toma y la épica entra en la visión, que la persona aprueba (pregunta P4 de `cdd/testimonios/Vision/OUTPUTs/01-preguntas.md`). Si la persona elige B o C, este ADR pasa a `reemplazado` y el conocimiento se retira de `consulta:`.
+A. La persona dejó la elección al agente («Si querés…», 2026-11-27); el arranque la toma y la épica entra en la visión, que la persona aprueba (pregunta P4 de `CDD/Testimonios/Vision/OUTPUTs/01-preguntas.md`). Si la persona elige B o C, este ADR pasa a `reemplazado` y el conocimiento se retira de `consulta:`.
 
 Alcance de lo adoptado: el mapa de carga de su §0 («Diseñar desde cero…: §2, §3 y §5.1; §6 para verificar») en la parcela de documentación, no en este arranque. Sin integración con IA Layer, por la palabra de la persona. Donde el conocimiento choque con la norma, manda la norma (`cdd.py ancla`, «sustituye» no se admite): en particular, la forma del lock nombra la base de conocimientos por su nombre, y lo que va al repositorio público pasa el barrido de su §3.6.
 
 ## 4. Consecuencias
 
 - Épica de montaje y uso documentado (`vision.md` §4).
-- `cdd/cdd.lock.md`: `consulta:` declara `DocsAsCode-Designing-Specification` 1.5 `fe51898` con el sufijo literal de la base que exige la compuerta `ancla` (DEC-006).
+- `CDD/CDD.lock.md`: `consulta:` declara `DocsAsCode-Designing-Specification` 1.5 `fe51898` con el sufijo literal de la base que exige la compuerta `ancla` (DEC-006).

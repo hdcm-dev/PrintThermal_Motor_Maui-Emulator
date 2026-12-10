@@ -17,7 +17,7 @@ Revisé `git diff origin/main...HEAD`, lo que está sin commitear (incluida la s
 ### Hallazgos que bloquean
 
 **1. Falta la evidencia de verde que cita el cierre.**
-- Dónde: `cdd/parcelas/PAR-PTE-06-Documentacion/parcela.md:80`.
+- Dónde: `CDD/Parcelas/PAR-PTE-06-Documentacion/Parcela.md:80`.
 - Qué pasa: el cierre cita `evidencia/2026-11-27-pruebas.txt` y `.trx`, pero en `evidencia/` sólo están `rojo.txt` y `mutacion.txt`, y esta última sin commitear. El único verde a la vista es la línea `== base` de la mutación, que corre sólo `DocumentacionTests` (2 de 2). No hay verde de la solución completa.
 - Corrección: correr la solución completa sobre la cabeza, agregar los dos archivos y commitear también `mutacion.txt`.
 
@@ -66,7 +66,7 @@ Revisé `git diff origin/main...HEAD`, lo que está sin commitear (incluida la s
 - Corrección: advertirlo en `api.md` §2 y `diagnostico.md` §2, y recomendar `jq`.
 
 **10. LAZ-0013 dice algo que docs/ no cumple.**
-- Dónde: `cdd/lazo/LAZ-0013…md:35` afirma «`docs/` marca cada uno NO VERIFICADO».
+- Dónde: `CDD/Lazo/LAZ-0013…md:35` afirma «`docs/` marca cada uno NO VERIFICADO».
 - Qué pasa: el `docker pull` y el `docker run` con la imagen publicada (`montaje.md:38`, `:56-60`) no llevan la marca. Al contrario, `:64` presenta como medido lo que se midió con una imagen local de `5066fa3`.
 - Corrección: marcar NO VERIFICADO con la imagen publicada `1.0.0`.
 
@@ -164,7 +164,7 @@ Veredicto: refuta
   - Abrir un LAZ o una decisión para la persona y sumarlo a `pendientes:`.
 
 **2. El changelog no registra LAZ-0014.** — **menor**
-- `cdd/corpus/CHANGELOG.md:14` dice «LAZ-0013 abierto», pero LAZ-0014 también se abre en esta parcela.
+- `CDD/Corpus/CHANGELOG.md:14` dice «LAZ-0013 abierto», pero LAZ-0014 también se abre en esta parcela.
 
 **3. El índice de docs/ describe de menos lo que se controla.** — **menor**
 - `docs/README.md:50` dice «cada variable `Emulador__…`», pero la prueba también controla `Visor__UrlApi`.

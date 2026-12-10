@@ -21,7 +21,7 @@ parcela:
 
 ## 1. Duda o hallazgo
 
-Auditoría del cierre de PAR-PTE-02 (2026-11-27, `cdd/parcelas/PAR-PTE-02-Ticket-Png/evidencia/2026-11-27-auditoria.md`, hallazgo 2): con la cola `end_of_ticket = feed` o `none` la librería cliente no manda corte (Especificacion-58HB6 §4.1). El intérprete cierra ese ticket con el próximo ESC @ o con `Finalizar` (fin de la conexión). Si la conexión queda abierta y no llega otro ticket, el ticket no se guarda: no hay plazo de inactividad decidido. Tampoco está escrito en PAR-PTE-03 que el transporte deba llamar `Finalizar` y conectar el almacén (`AlmacenDeTickets.Escuchar`).
+Auditoría del cierre de PAR-PTE-02 (2026-11-27, `CDD/Parcelas/PAR-PTE-02-Ticket-PNG/Evidencia/2026-11-27-auditoria.md`, hallazgo 2): con la cola `end_of_ticket = feed` o `none` la librería cliente no manda corte (Especificacion-58HB6 §4.1). El intérprete cierra ese ticket con el próximo ESC @ o con `Finalizar` (fin de la conexión). Si la conexión queda abierta y no llega otro ticket, el ticket no se guarda: no hay plazo de inactividad decidido. Tampoco está escrito en PAR-PTE-03 que el transporte deba llamar `Finalizar` y conectar el almacén (`AlmacenDeTickets.Escuchar`).
 
 ## 2. Clasificación
 

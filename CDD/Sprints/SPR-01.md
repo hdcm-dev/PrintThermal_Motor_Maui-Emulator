@@ -10,7 +10,7 @@
 
 ## 1. Sprint Goal
 
-Construir el emulador 1.0 en .NET 10 y publicar su release e imagen en GitHub cuando pase las pruebas. Palabra de la persona: E2 de `cdd/testimonios/Vision/OUTPUTs/01-respuestas.md` («Construí y publicá la 1.0 … construyo el emulador en .NET 10 y publico release e imagen en GitHub cuando pase las pruebas. Lleva varias etapas.»), 2026-11-27. Selección de parcelas: DEC-007.
+Construir el emulador 1.0 en .NET 10 y publicar su release e imagen en GitHub cuando pase las pruebas. Palabra de la persona: E2 de `CDD/Testimonios/Vision/OUTPUTs/01-respuestas.md` («Construí y publicá la 1.0 … construyo el emulador en .NET 10 y publico release e imagen en GitHub cuando pase las pruebas. Lleva varias etapas.»), 2026-11-27. Selección de parcelas: DEC-007.
 
 Por qué es valioso: cierra el Product Goal (CE-1 a CE-5, PAR-PTE-02 a PAR-PTE-04) y deja una imagen de versión fija que otros agentes pueden montar (PAR-PTE-05) y consultar (PAR-PTE-06).
 
