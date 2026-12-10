@@ -7,6 +7,24 @@
 | fecha | 2026-12-10 |
 | framework de destino | IA.CDD 0.16.1 (`5fbbade`) |
 
+## Índice
+
+- [1. Procedencia](#1-procedencia)
+- [2. Problema](#2-problema)
+- [3. Destinatarios](#3-destinatarios)
+- [4. Producto imaginado](#4-producto-imaginado)
+- [5. Objetivo de esta etapa](#5-objetivo-de-esta-etapa)
+- [6. Restricciones y antiobjetivos](#6-restricciones-y-antiobjetivos)
+- [7. Fuentes](#7-fuentes)
+- [8. Tecnología](#8-tecnología)
+- [9. Criterios de éxito](#9-criterios-de-éxito)
+- [10. Riesgos](#10-riesgos)
+- [11. Preguntas abiertas](#11-preguntas-abiertas)
+- [12. Retornos](#12-retornos)
+- [13. Trazabilidad](#13-trazabilidad)
+- [14. Aprobación](#14-aprobación)
+- [15. Control de cambios](#15-control-de-cambios)
+
 ## 1. Procedencia
 
 `procedencia: agente` · `autor: agente entrevistador` · `fecha: 2026-11-27` · `planteo: 1.1` · `integrador: 1.1`
