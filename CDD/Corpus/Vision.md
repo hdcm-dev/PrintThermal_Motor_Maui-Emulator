@@ -3,7 +3,7 @@ id: VIS
 version: 1
 gobierno: humano
 tipo: explicacion
-aprobado: "Fernando 2026-11-27 versión: 1 sha256: f5f7f411ec88647d4fcfcb33ddbfdacd3a84b11a1f064331855b000f4acfab1c testimonio: CDD/Testimonios/Vision/OUTPUTs/01-respuestas.md migrada: 0.16.1"
+aprobado: "PO de PrintThermal_Motor_Maui-Emulator 2026-11-27 versión: 1 sha256: f5f7f411ec88647d4fcfcb33ddbfdacd3a84b11a1f064331855b000f4acfab1c testimonio: CDD/Testimonios/Vision/OUTPUTs/01-respuestas.md migrada: 0.16.1"
 procedencia: humano
 rutas: []
 ---
