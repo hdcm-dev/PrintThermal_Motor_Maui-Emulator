@@ -5,7 +5,7 @@ gobierno: humano
 estado: aceptado
 rutas: []
 ---
-# ADR-0008 · Conocimiento de montaje del emulador en Ng.IA-Context.Scene
+# ADR-0008 · Conocimiento de montaje del emulador en REF-0001
 
 ## Índice
 

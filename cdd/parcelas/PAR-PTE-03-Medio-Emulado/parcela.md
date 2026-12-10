@@ -23,7 +23,7 @@ pendientes:
   - {que: "el periférico en un contenedor propio con --network container: del emulador no está medido (la prueba real corrió dentro del contenedor del emulador)", registro: LAZ-0005}
   - {que: "la entrega de IReceptorDeBytes al almacén de tickets no tiene parcela que la conecte", registro: LAZ-0010}
   - {que: "un vínculo quedó inservible en la prueba real (causa sin separar: consentimiento tardío o binario con pings); falta recuperación y confirmación automática", registro: LAZ-0011}
-  - {que: "el consumo de tokens de la pila no se asienta frente al umbral firmado de 2,5 M (R:15)", registro: LAZ-0012}
+  - {que: "el consumo de tokens de la pila no se asienta frente al umbral firmado de REF-0002 (R:15)", registro: LAZ-0012}
 decisiones:
   - {id: D1, tema: "TS-2 y TS-3: pila propia frente a puente y emparejamiento emulado frente al real. Mesa de otro contexto (tres comisiones, refutador y jurado de cinco, mismo modelo): TS-3 = A y TS-2 = A por unanimidad; el texto para ADR-0004 va al lote de K2 de la Review", clase: K2, adr: ADR-0004}
   - {id: D2, tema: "gRPC de netsim sin paquetes: HTTP/2 sin TLS de HttpClient y protobuf escrito a mano para los cinco mensajes que se usan; no suma dependencias ni toca Directory.Packages.props", clase: K1}

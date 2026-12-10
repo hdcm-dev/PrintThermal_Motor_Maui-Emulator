@@ -7,7 +7,7 @@
 3. [Ronda 3](#ronda-3)
 
 Informes verbatim del auditor refutador (04 §2 paso 5). La primera ronda auditó la cabeza 05789b1; la segunda, ade3907 más sus correcciones; la tercera, ed5c15a. Después de la ronda 3, los registros LAZ-0006, LAZ-0007 y LAZ-0008 que citan los informes pasaron a
-LAZ-0010, LAZ-0011 y LAZ-0012, porque PAR-PTE-04 tomó de 0006 a 0009 en paralelo; el contenido no cambió.
+LAZ-0010, LAZ-0011 y LAZ-0012, porque PAR-PTE-04 tomó de 0006 a 0009 en paralelo; el contenido no cambió. Transcripción declarada (Rules-Decisiones §3), 2026-12-10, migración a IA.CDD 0.16.1: `transcribe: agente` · `canal: repositorio` · `original: PrintThermal_Motor_Maui-Emulator.Private/Testimonios/CDD/Parcelas/PAR-PTE-03-Medio-Emulado/Evidencia/2026-11-27-auditoria.md sha256: 9b9028069a5b37015c7769b77d18e8dff863cde45ab9f4c5da820a003b680448` · cambio: el presupuesto de tokens pasa a REF-0002; el resto, palabra por palabra y con las mismas líneas.
 
 ## Ronda 1
 
@@ -80,9 +80,9 @@ Los dos «NO VERIFICADO» de la ronda 1 siguen sin verificar: el DM ante una PN 
 ### Hallazgos nuevos
 
 **N1 · bloqueante · Un hallazgo procedente de la mesa queda escondido bajo «NO VERIFICADO».**
-- **Qué pasa.** El consumo de tokens de la pila contra el umbral firmado de 2,5 M (R:15) figura sólo como «NO VERIFICADO … que no se asentó» (`parcela.md:104`), sin fila en `pendientes:` ni LAZ.
+- **Qué pasa.** El consumo de tokens de la pila contra el umbral firmado de REF-0002 (R:15) figura sólo como «NO VERIFICADO … que no se asentó» (`parcela.md:104`), sin fila en `pendientes:` ni LAZ.
 - **Lo que dice la mesa.** Lo votó procedente 5 de 5 (h2, `dictamen.md:34`), y el propio dictamen lo lista como «Deuda declarada: el consumo de tokens no se asentó (h2)» (`dictamen.md:69-70`). Costo/beneficio advierte que «el techo estimado coincide con el umbral y faltan dos parcelas de pila» (`jurado/03-costo-beneficio.md:34`).
-- **Por qué bloquea.** Es un supuesto que cambia algo si es falso: si el consumo supera 2,5 M, D1 vuelve a la persona con B (`dictamen.md:56-57`). Según 04 §6 eso exige un LAZ abierto, y 04 §2 paso 5 nombra este caso: «un rótulo que esconde un pendiente». Es el mismo patrón que el hallazgo 2 de la ronda 1.
+- **Por qué bloquea.** Es un supuesto que cambia algo si es falso: si el consumo supera REF-0002, D1 vuelve a la persona con B (`dictamen.md:56-57`). Según 04 §6 eso exige un LAZ abierto, y 04 §2 paso 5 nombra este caso: «un rótulo que esconde un pendiente». Es el mismo patrón que el hallazgo 2 de la ronda 1.
 - **Agravante.** El dictamen dice «deuda declarada» y la parcela no la declara.
 - **Arreglo.** Una fila en `pendientes:` con su LAZ (asentar el consumo de PAR-PTE-03 y de las parcelas de pila siguientes), o asentar el consumo ahora.
 
@@ -131,7 +131,7 @@ VEREDICTO: no refutado
 
 | # | Estado | Ancla |
 |---|---|---|
-| N1 · Consumo de tokens bajo «NO VERIFICADO» | resuelto | `parcela.md:26` → LAZ-0008 `abierto`. Trata exactamente el umbral de 2,5 M (R:15), y su §2 dice qué pasa si se supera: D1 vuelve a la persona. Ya no figura en «NO VERIFICADO» (`parcela.md:101-105`). El dictamen también lo cita (`dictamen.md:70`). |
+| N1 · Consumo de tokens bajo «NO VERIFICADO» | resuelto | `parcela.md:26` → LAZ-0008 `abierto`. Trata exactamente el umbral de REF-0002 (R:15), y su §2 dice qué pasa si se supera: D1 vuelve a la persona. Ya no figura en «NO VERIFICADO» (`parcela.md:101-105`). El dictamen también lo cita (`dictamen.md:70`). |
 | N2 · La prosa afirma correcciones que no ocurrieron | resuelto en parte | `parcela.md:112-118` ahora detalla cada menor: el 6 «aceptado por la mesa», el 10 con `estado` en `en-curso` y el 11 en «Lo aprendido» (`:109`). Quedan dos «corregido» de más: ver M2. |
 | N3 · Variable confundida en LAZ-0007 | resuelto en parte | El título y el §1 de LAZ-0007 nombran las dos hipótesis. `parcela.md:25` y `:108` las bajan a hipótesis. Pero la evidencia y la fila 62 del dictamen siguen nombrando una sola causa: ver M1. |
 | N4 · El mínimo de SDP está en el camino medido | resuelto | `parcela.md:96` y `prueba-real.txt:15-16` dicen que el mínimo está en el camino de ServiceSearchAttribute, sin efecto con los máximos que mandó Android. Que el Total corregido no estaba en el camino medido también queda dicho. |

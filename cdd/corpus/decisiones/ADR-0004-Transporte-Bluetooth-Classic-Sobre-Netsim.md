@@ -18,7 +18,7 @@ rutas: []
 
 - La librería que usa la impresora real habla Bluetooth Classic, RFCOMM, perfil de puerto serie, con socket seguro: el emulador tiene que publicar el registro SDP y admitir el emparejamiento (intake §8; X:7, X:8).
 - Un contenedor aparte no llega al simulador de radio del emulador por IP; sí compartiendo el espacio de red del contenedor del emulador (X:10).
-- Dirección del intake: Bumble sólo en la prueba corta; pila propia en C# después; sobre 2,5 millones de tokens se vuelve a la persona (intake §6, §8; R:15, respuesta de un agente en rol, incluida en el texto que la persona firmó).
+- Dirección del intake: Bumble sólo en la prueba corta; pila propia en C# después; sobre REF-0002 (presupuesto de tokens) se vuelve a la persona (intake §6, §8; R:15, respuesta de un agente en rol, incluida en el texto que la persona firmó).
 - Fuente pública, abierta el 2026-11-27 (https://google.github.io/bumble/platforms/android.html): «The Android emulator's virtual Bluetooth controller is called Netsim.»; «Both ways are controlled via gRPC requests to the Android emulator controller and/or from the Android emulator.»; la misma página advierte: «Bluetooth support in the Android emulator is a recent feature that may still be evolving.»
 - Dos tensiones siguen abiertas con dueño «mesa» y destino «diferida: siembra» (intake §11): TS-2 (emparejamiento emulado frente al real) y TS-3 (pila propia frente a puente). Las dos dependen de la prueba corta S0-S8 (PA-4, «diferida: prueba corta»). Hay registros locales de una corrida de la prueba corta fuera de los repositorios; no están publicados ni juzgados, y este ADR no los usa como evidencia.
 

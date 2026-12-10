@@ -22,8 +22,8 @@ parcela:
 ## 1. Duda o hallazgo
 
 PAR-PTE-03, 2026-11-27, mesa de TS-2 y TS-3 (h2, procedente 5 de 5) y auditor de cierre (ronda 2, N1). El intake firmado
-(§8, R:15) dice que la pila propia en C# vuelve a la persona, con Bumble como puente, si supera 2,5 millones de tokens.
-La estimación previa de la pila era de 1,5 a 2,5 millones (Medios y factibilidad §3, NO VERIFICADA). PAR-PTE-03 no asentó
+(§8, R:15) dice que la pila propia en C# vuelve a la persona, con Bumble como puente, si supera REF-0002 (presupuesto de tokens).
+La estimación previa de la pila era de un rango con techo en REF-0002 (Medios y factibilidad §3, NO VERIFICADA). PAR-PTE-03 no asentó
 su consumo, y faltan parcelas que tocan la pila (PAR-PTE-04 conecta el receptor, PAR-PTE-05 mide el contenedor aparte).
 Sin ese registro, el disparador firmado no se puede activar.
 
