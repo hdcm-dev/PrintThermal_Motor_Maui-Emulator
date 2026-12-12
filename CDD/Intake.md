@@ -3,7 +3,7 @@
 | Campo | Valor |
 |---|---|
 | versión | 1.3 |
-| estado | borrador |
+| estado | aprobado |
 | fecha | 2026-12-10 |
 | framework de destino | IA.CDD 0.16.1 (`5fbbade`) |
 
@@ -127,7 +127,7 @@ PA-6 quedó respondida: producto en .NET 10 (I:21).
 
 ## 14. Aprobación
 
-Pendiente de la firma del PO de PrintThermal_Motor_Maui-Emulator.
+`aprobado: mesa devolucion-0001 2026-12-12 versión: 1.3 sha256: 48818eeedee3dcb7f4cfdc9a5e21b6900fa0206abca535bb16dafa9214c97229 delegacion: PROMPTs/00-Fase-Previa/03-Normalizado/04-Respuestas.md`
 
 La versión 1.2 la firmó el PO de PrintThermal_Motor_Maui-Emulator el 2026-11-27, con sha256 `86b40e98947511c1d7c4c260f7b944b104e3f85748ddcd46e52ef2e0ca80e442` y testimonio `PROMPTs/00-Fase-Previa/01-Relevamiento/OUTPUTs/03-respuestas.md`.
 
